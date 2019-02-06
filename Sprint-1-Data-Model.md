@@ -17,9 +17,8 @@
 
 ## DashBoard Service
 * Username
-* Token
-* Url
-* Type of Application
+* Url(s)
+* Type of Application(s)
 
 ## Agent Service
 * Type of Applictaion
