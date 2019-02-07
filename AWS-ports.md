@@ -1,0 +1,4 @@
+## Exposed ports: 8000-8100
+
+* J2E test environment- 8080
+* node.js test environment- 8082
