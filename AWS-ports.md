@@ -5,4 +5,3 @@
 * datacollector- 8001
 * syscopsignup- 8096
 * loginservice- 8090
-* syscop-python-test- 8000
