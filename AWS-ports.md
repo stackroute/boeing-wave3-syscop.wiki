@@ -1,9 +1,13 @@
 ## Exposed ports: 8000-8100
 
 * J2E test environment- 8080
-  * Endpoint: 1.  13.232.165.99:8080/CRUDJ2E
+  * Endpoint: 
+
+              1.  13.232.165.99:8080/CRUDJ2E
 * node.js test environment- 8082
-  * Endpoint: 1. get: 13.232.165.99:8080/hi
+  * Endpoint: 
+
+              1. get: 13.232.165.99:8080/hi
 
               2. get: 13.232.165.99:8082/tracks
 * datacollector- 8001
@@ -17,4 +21,4 @@
 * syscopsignup- 8096
 * loginservice- 8090
 * python test environment- 8002
-  * Endpoint:
+  
