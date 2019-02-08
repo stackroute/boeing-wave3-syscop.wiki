@@ -23,4 +23,6 @@
 * syscopsignup- 8096
 * loginservice- 8090
 * python test environment- 8002
+* agent: 8007
+* musicapp: 8003
   
