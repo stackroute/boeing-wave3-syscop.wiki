@@ -1,6 +1,5 @@
 ### Backlogs from sprint 1
 1. Angular integration
-2. Kafka and data-collector integration in AWS
 ### Current Sprint plan
 1. Agent to monitor Python applications
 2. Agent to monitor docker applications
