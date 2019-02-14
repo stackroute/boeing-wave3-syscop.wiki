@@ -25,4 +25,9 @@
 * python test environment- 8002
 * agent: 8007
 * musicapp: 8003
+* frontend: 8004
+* kafka: 8030, 8084, 8083, 8081
+* dummyproducer: 8091
+* eureka: 8005
+* api gateway: 8095
   
