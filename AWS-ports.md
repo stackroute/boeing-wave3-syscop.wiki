@@ -30,6 +30,6 @@
 * dummyproducer: 8091
 * eureka: 8010
 * api gateway: 8095
-* Monitoring service: 8008
-* CRUDJ2E test env: 8009
+* Monitoring service: 8018
+
   
