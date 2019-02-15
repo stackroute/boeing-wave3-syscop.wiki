@@ -28,6 +28,7 @@
 * frontend: 8004
 * kafka: 8030, 8084, 8083, 8081
 * dummyproducer: 8091
-* eureka: 8005
+* eureka: 8010
 * api gateway: 8095
+* Monitoring service: 8008
   
