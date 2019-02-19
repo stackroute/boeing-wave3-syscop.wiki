@@ -1,2 +1,2 @@
 Architecture:
-[ARC](https://drive.google.com/file/d/1kfnGZ6DxRdkCEb0k2UUVQJDbUZryOuKb/view?usp=sharing)
+[ARC](https://www.draw.io/?client=1#G1kfnGZ6DxRdkCEb0k2UUVQJDbUZryOuKb)
