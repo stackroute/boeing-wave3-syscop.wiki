@@ -17,7 +17,7 @@
 * appRegistration: 8069
 * processor-service: 8033
 * alert-service: 8019
-* data-collector:
+* data-collector: 8001
 * dashboard-service:
 
   
